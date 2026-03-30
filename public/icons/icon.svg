@@ -1,0 +1,81 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="18" y1="16" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF8F1" />
+      <stop offset="1" stop-color="#F2FAFF" />
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(34 34) rotate(90) scale(28)">
+      <stop stop-color="#FB923C" stop-opacity="0.24" />
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coolGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(95 92) rotate(90) scale(30)">
+      <stop stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="12" y="12" width="104" height="104" rx="30" fill="url(#panel)" />
+  <rect x="12.75" y="12.75" width="102.5" height="102.5" rx="29.25" stroke="#0F172A" stroke-opacity="0.1" stroke-width="1.5" />
+
+  <circle cx="34" cy="34" r="28" fill="url(#warmGlow)" />
+  <circle cx="95" cy="92" r="30" fill="url(#coolGlow)" />
+
+  <rect x="24" y="24" width="44" height="44" rx="16" fill="#0F172A" />
+  <rect x="24.75" y="24.75" width="42.5" height="42.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+
+  <path
+    d="M35 56L46 34L57 56"
+    stroke="#FFF7ED"
+    stroke-width="6.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M40 48H52"
+    stroke="#FFF7ED"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+
+  <rect x="60" y="60" width="44" height="44" rx="16" fill="#FFFBF5" />
+  <rect x="60.75" y="60.75" width="42.5" height="42.5" rx="15.25" stroke="#D9C7B5" stroke-width="1.5" />
+
+  <path
+    d="M84 72L79.5 76.5"
+    stroke="#0369A1"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M71 80H93"
+    stroke="#0369A1"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M82 82C77.8 87 74.2 91.3 69.5 96"
+    stroke="#0369A1"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M77 82C83 86.2 88.8 90.7 95 96"
+    stroke="#0369A1"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M58 60C63 57.8 69.4 58.6 74 63"
+    stroke="#EA580C"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M68 58L74 63L69 70"
+    stroke="#EA580C"
+    stroke-width="6.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

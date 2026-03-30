@@ -1,0 +1,7 @@
+@import '@/src/styles/theme.css';
+
+.options-shell {
+  max-width: 880px;
+  margin: 0 auto;
+  padding-block: 32px 56px;
+}
